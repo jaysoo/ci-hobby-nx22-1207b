@@ -1,0 +1,12 @@
+{
+  "name": "@demo/hello",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "targets": {
+      "lint": { "command": "echo lint hello", "cache": true },
+      "test": { "command": "echo test hello", "cache": true },
+      "build": { "command": "echo build hello", "cache": true }
+    }
+  }
+}
